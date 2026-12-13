@@ -1,6 +1,6 @@
 # Hey, I'm T3GB.
 
-Independent developer from Iraq 🇮🇶
+uhmm i do some stuff 
 
 I build software because I enjoy solving problems and creating things that make everyday life easier. Most of my projects started with a simple thought: **Why not build it myself?**
 
